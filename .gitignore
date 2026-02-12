@@ -1,0 +1,69 @@
+# =========================
+# Dependencies
+# =========================
+node_modules/
+APP/node_modules/
+server/node_modules/
+
+# =========================
+# Environment Files
+# =========================
+.env
+.env.*
+.env*.local
+APP/.env
+server/.env
+
+# =========================
+# Expo / React Native
+# =========================
+APP/.expo/
+APP/dist/
+APP/web-build/
+APP/expo-env.d.ts
+
+# Metro
+APP/.metro-health-check*
+
+# Native
+APP/.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Generated Native Folders
+APP/ios/
+APP/android/
+
+# =========================
+# Server Build Files
+# =========================
+server/dist/
+server/build/
+
+# =========================
+# Logs
+# =========================
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# =========================
+# macOS
+# =========================
+.DS_Store
+
+# =========================
+# Credentials
+# =========================
+google-services.json
+GoogleService-Info.plist
+*.pem
+
+# =========================
+# TypeScript
+# =========================
+*.tsbuildinfo

@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-expo-app@latest SkipApp --template blank-typescript)",
+      "Bash(npm install:*)",
+      "Bash(npx expo start:*)",
+      "Bash(npm ls:*)",
+      "Bash(npx expo install:*)",
+      "Bash(node -e \"\nconst glyphMap = require\\(''@expo/vector-icons/build/vendor/react-native-vector-icons/glyphmaps/Ionicons.json''\\);\nconst icons = [''sparkles'', ''sparkles-outline'', ''bag-outline'', ''wine-outline'', ''storefront-outline'', ''cart-outline'', ''medkit-outline'', ''star-outline'', ''fast-food-outline'', ''restaurant-outline'', ''leaf-outline'', ''pizza-outline'', ''fish-outline'', ''flame-outline'', ''pricetag'', ''star'', ''heart'', ''heart-outline'', ''search'', ''close-circle'', ''chevron-forward'', ''chevron-down'', ''close'', ''arrow-back'', ''location-sharp'', ''person-circle-outline'', ''filter'', ''cart-outline'', ''receipt-outline'', ''home-outline'', ''search-outline'', ''person-circle'', ''home'', ''receipt'', ''navigate-outline'', ''locate-outline'', ''business-outline'', ''walk-outline'', ''time-outline'', ''card-outline'', ''logo-apple'', ''logo-facebook'', ''logo-google'', ''eye-outline'', ''eye-off-outline'', ''phone-portrait-outline'', ''person-add-outline'', ''leaf-outline'', ''checkmark'', ''arrow-forward'', ''information-circle-outline'', ''close-circle-outline'', ''storefront-outline'', ''locate'', ''add'', ''pencil'', ''chevron-up'', ''chevron-back'', ''chatbubble-outline'', ''thumbs-up'', ''thumbs-down'', ''share-outline'', ''help-circle-outline'', ''document-text-outline'', ''bag-handle-outline'', ''moon-outline'', ''gift-outline'', ''log-in-outline'', ''trash-outline''];\nconst missing = icons.filter\\(i => !\\(i in glyphMap\\)\\);\nconsole.log\\(''Missing icons:'', missing.length ? missing.join\\('', ''\\) : ''NONE''\\);\n\")",
+      "Bash(node -e:*)"
+    ]
+  }
+}
